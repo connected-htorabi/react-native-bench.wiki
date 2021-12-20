@@ -4,7 +4,7 @@ In this course, we'll look at the methods and best practices for building reusab
 
 We’ll go through the following advanced React patterns:
 
-* **Compound Components**
+* **[Compound Components](https://github.com/connected-htorabi/react-native-bench/wiki/Compound-Components-Pattern)**
 * **Props Collection**
 * **Prop Getters**
 * **State Initializers**
