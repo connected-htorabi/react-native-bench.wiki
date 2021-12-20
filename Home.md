@@ -1,0 +1,14 @@
+Welcome to the Advanced React patterns wiki!
+
+In this course, we'll look at the methods and best practices for building reusable components that don’t sacrifice flexibility.
+
+We’ll go through the following advanced React patterns:
+
+* **Compound Components**
+* **Props Collection**
+* **Prop Getters**
+* **State Initializers**
+* **State Reducers**
+* **Control Props**
+
+This repo is used as a boilerplate for consuming these patterns and implementing a React Native app but you can use them in any other web or mobile application
