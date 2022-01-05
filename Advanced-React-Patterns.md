@@ -5,10 +5,10 @@ In this course, we'll look at the methods and best practices for building reusab
 We’ll go through the following advanced React patterns:
 
 * **[Compound Components](https://github.com/connected-htorabi/react-native-bench/wiki/Compound-Components-Pattern)**
+* **[Control Props](https://github.com/connected-htorabi/react-native-bench/wiki/Control-Props)**
 * **Props Collection**
 * **Prop Getters**
 * **State Initializers**
 * **State Reducers**
-* **Control Props**
 
 This repo is used as a boilerplate for consuming these patterns and implementing a React Native app but you can use them in any other web or mobile application
