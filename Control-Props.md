@@ -153,14 +153,11 @@ function App () {
           onExpand={onExpand}
           key={index}
         >
-          <Expandable.Header
-            style={{ color: 'red', border: '1px solid teal' }}
-            data-index={index}
-          >
+          <Header data-index={index}>
             {header}
           </Header>
           <Icon />
-          <Body>{note}</Expandable.Body>
+          <Body>{note}</Body>
         </Expandable>
       ))}
     </div>
