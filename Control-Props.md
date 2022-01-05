@@ -118,3 +118,55 @@ const Expandable = ({ children, onExpand, className = '',
 
 export default Expandable
 ```
+
+And this is how we use the controlled props:
+
+```
+import React, { useState } from 'react'
+import './App.css'
+import Expandable from './components/Expandable'
+
+const information = [
+  {
+    header: 'First Header',
+    note: 'First Note'
+  },
+  {
+    header: 'Second Header',
+    note: 'Second Note'
+  },
+  {
+    header: 'Third Header',
+    note: 'Third Note'
+  }
+]
+
+function App () {
+  const [activeIndex, setActiveIndex] = useState(null)
+  const onExpand = evt => setActiveIndex(evt.target.dataset.index)
+
+  return (
+    <div className='App'>
+      {information.map(({ header, note }, index) => (
+        <Expandable
+          shouldExpand={index === +activeIndex}
+          onExpand={onExpand}
+          key={index}
+        >
+          <Expandable.Header
+            style={{ color: 'red', border: '1px solid teal' }}
+            data-index={index}
+          >
+            {header}
+          </Header>
+          <Icon />
+          <Body>{note}</Expandable.Body>
+        </Expandable>
+      ))}
+    </div>
+  )
+}
+
+
+export default App
+```
