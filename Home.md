@@ -2,7 +2,7 @@ Welcome to the Advanced React patterns wiki!
 
 In this course, we'll look at the methods and best practices for building reusable components that don’t sacrifice flexibility.
 
-We’ll go through the following advanced React patterns:
+We’ll go through the following topics:
 
 * **[Compound Components](https://github.com/connected-htorabi/react-native-bench/wiki/Compound-Components-Pattern)**
 * **[Control Props](https://github.com/connected-htorabi/react-native-bench/wiki/Control-Props)**
