@@ -8,7 +8,7 @@ We’ll go through the following topics:
 * **[Control Props](https://github.com/connected-htorabi/react-native-bench/wiki/Control-Props)**
 * **[Custom Hooks](https://github.com/connected-htorabi/react-native-bench/wiki/Custom-Hooks)**
 * **[Props Collection](https://github.com/connected-htorabi/react-native-bench/wiki/Props-Collection)**
-* **Prop Getters**
+* **[Prop Getters](https://github.com/connected-htorabi/react-native-bench/wiki/Prop-Getters)**
 * **State Initializers**
 * **State Reducers**
 
