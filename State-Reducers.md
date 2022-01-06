@@ -12,3 +12,5 @@ With the state reducer pattern, there’s a significant change in how internal s
 Here’s an illustration:
 
 <img src="https://github.com/connected-htorabi/react-native-bench/blob/main/images/wiki%20-%20state%20reducer%202.png" width="400" />
+
+With state reducers, what’s important to note is that before we make any internal state update, we send our proposed changes over to the user. If the user is okay with the changes, we go ahead and update state with our proposed changes. If they need to override a state change, they can do that as well.
