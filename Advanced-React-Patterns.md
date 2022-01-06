@@ -6,7 +6,7 @@ We’ll go through the following advanced React patterns:
 
 * **[Compound Components](https://github.com/connected-htorabi/react-native-bench/wiki/Compound-Components-Pattern)**
 * **[Control Props](https://github.com/connected-htorabi/react-native-bench/wiki/Control-Props)**
-* **Props Collection**
+* **[Props Collection](https://github.com/connected-htorabi/react-native-bench/wiki/Props-Collection)**
 * **Prop Getters**
 * **State Initializers**
 * **State Reducers**
